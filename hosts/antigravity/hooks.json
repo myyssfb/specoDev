@@ -1,0 +1,38 @@
+{
+  "specodev-team-guard": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "scripts\\run-node24.cmd ./scripts/hook.mjs --event PreToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "scripts\\run-node24.cmd ./scripts/hook.mjs --event SessionStart",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "scripts\\run-node24.cmd ./scripts/hook.mjs --event PreInvocation",
+        "timeout": 5
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "scripts\\run-node24.cmd ./scripts/hook.mjs --event Stop",
+        "timeout": 5
+      }
+    ]
+  }
+}

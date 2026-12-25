@@ -1,0 +1,4 @@
+- insert:
+    - id: autonomous-dev-team
+      name: 'dsh-autonomous-dev-team'
+      config: {}

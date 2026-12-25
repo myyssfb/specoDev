@@ -1,0 +1,15 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "specodev",
+  "displayName": "SpecoDev",
+  "version": "0.1.0",
+  "description": "Spec-Driven autonomous development team plugin for Antigravity: read-only Captain, scoped Engineers with explicit skill mounting, independent Reviewer, and on-demand Critic.",
+  "author": {
+    "name": "SpecoDev"
+  },
+  "suggestedPrompts": [
+    "使用 /specodev 梳理项目目标、SDD 验收标准、角色技能与团队草案",
+    "打开 SpecoDev 侧栏查看工位、任务、计划、证据与决定"
+  ],
+  "logo": "assets/logo.svg"
+}

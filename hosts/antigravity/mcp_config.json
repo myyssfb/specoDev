@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "specodev": {
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "${PLUGIN_ROOT}/scripts/run-node24.cmd",
+        "${PLUGIN_ROOT}/server/mcp-server.js",
+        "--plugin-root",
+        "${PLUGIN_ROOT}",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ],
+      "tools": {
+        "specodev_session": { "eager": true },
+        "specodev_panel": { "eager": true },
+        "specodev_snapshot": { "eager": true },
+        "specodev_plan": { "eager": true },
+        "specodev_task": { "eager": true },
+        "specodev_dispatch": { "eager": true },
+        "specodev_guidance": { "eager": true },
+        "specodev_verify": { "eager": true },
+        "specodev_review": { "eager": true },
+        "specodev_team": { "eager": true }
+      }
+    }
+  }
+}

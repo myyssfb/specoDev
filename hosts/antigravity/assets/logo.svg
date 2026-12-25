@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Autonomous development team">
+  <path d="M18 11.5 9.5 25M18 11.5 26.5 25M9.5 25h17" fill="none" stroke="#3f7f9a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <circle cx="18" cy="10.5" r="4.2" fill="#2f6f8f"/>
+  <circle cx="9" cy="25.5" r="3.4" fill="#3f8fae"/>
+  <circle cx="27" cy="25.5" r="3.4" fill="#3f8fae"/>
+  <circle cx="18" cy="18.3" r="1.7" fill="#8fc6d8"/>
+</svg>
